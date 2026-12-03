@@ -1,0 +1,2 @@
+performance.mark("js-parse-end:code-menu-dadeef8ffce8ff08.js");
+export const __rspack_esm_ids=[57045];export const __webpack_modules__={814121(){}};import{__webpack_require__ as e}from"./wp-runtime-f9ccde220cec3700.js";import*as o from"./code-menu-dadeef8ffce8ff08.js";e.C(o);import*as r from"./app-runtime-5fbab554d8030c5a.js";e.C(r);import*as s from"./react-core-c9a55926aaffe114.js";e.C(s);import*as c from"./76260-935d35251c8bd9ef.js";e.C(c);import*as m from"./core-914bf0dd846bdd86.js";e.C(m),e(e.s=814121);
